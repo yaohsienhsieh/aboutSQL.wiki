@@ -1,3 +1,7 @@
+### TRUNCATE TABLE
+
+[SQL Truncate Table](http://www.1keydata.com/tw/sql/sqltruncate.html)
+
 ### 有趣的例子：
 SELECT employee_name
 
