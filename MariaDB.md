@@ -44,14 +44,14 @@ mysql -u root -p
 
 防火牆相關命令
 
-# firewall-cmd --state
+ firewall-cmd --state
 
-# firewall-cmd --list-all
+ firewall-cmd --list-all
 
-# firewall-cmd --list-interfaces
+ firewall-cmd --list-interfaces
 
-# firewall-cmd --get-service
+ firewall-cmd --get-service
 
-# firewall-cmd --query-service service_name
+ firewall-cmd --query-service service_name
 
-# firewall-cmd --add-port=8080/tcp
+ firewall-cmd --add-port=8080/tcp
